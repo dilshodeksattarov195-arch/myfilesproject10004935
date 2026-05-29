@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "shippingcalculate",
+        "uuid": 37209900,
+        "checksum": "pm21i"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
